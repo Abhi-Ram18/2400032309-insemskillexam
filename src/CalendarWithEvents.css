@@ -1,0 +1,64 @@
+.calendar-container {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 20px;
+  background-color: #121212; /* dark background */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  color: #e0e0e0; /* light text */
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  justify-content: center;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.calendar-day {
+  padding: 10px;
+  border-radius: 8px;
+  background-color: #1e1e1e; /* dark day cells */
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  color: #e0e0e0;
+}
+
+.calendar-day:hover {
+  background-color: #333333; /* slightly lighter on hover */
+  transform: scale(1.05);
+}
+
+.calendar-day.selected {
+  background-color: #4caf50; /* green for selected */
+  color: white;
+}
+
+.event-section {
+  margin-top: 20px;
+  text-align: left;
+  max-width: 400px;
+  margin: 20px auto;
+  background-color: #1e1e1e; /* dark background */
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  color: #e0e0e0; /* light text */
+}
+
+.event-section h3 {
+  color: #ffffff;
+}
+
+.event-section ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #cccccc;
+}
+
+.event-section p {
+  color: #bbbbbb;
+}
